@@ -5,6 +5,7 @@ git clone https://github.com/BaconFireTeam/OnboardWebApp-Backend.git
 2. I will create a new release_DATE branch every day. Follow those steps: 
 ```bash
 git checkout master
+git pull origin master
 git checkout -b release_DATE
 git pull origin release_DATE
 git checkout -b yourname_feature
@@ -18,3 +19,4 @@ git commit -m "say what you do for this commit"
 # push to GitHub (remote)
 git push origin yourname_feature
 ```
+4. Raise Pull Request
